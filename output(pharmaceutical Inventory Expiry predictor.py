@@ -33,7 +33,7 @@ KeyError: 'Stock-Quantity'
 ---Critical Expiry Alert---
                Product_Name Expiry_Date  Days_Until_Expiry  Stock_Quantity
 2               Paracetamol  2026-08-30                  2             200
-3  Ciprofloxacin(Anibiotic)  2026-09-02                  5              35
+3  Ciprofloxacin(Antibiotic)  2026-09-02                  5              35
 ----Near Expiry Alert----
               Product_Name Expiry_Date  Days_Until_Expiry  Stock_Quantity
 0  Amoxicillin(Antibiotic)  2026-09-15                 18              50
@@ -41,7 +41,7 @@ KeyError: 'Stock-Quantity'
 ---Low Stock Alert---
 ['Product_ID', 'Product_Name', 'Batch_Number', 'Expiry_Date', 'Stock_Quantity', 'Days_Until_Expiry', 'Expiry_Status']
   Product_ID              Product_Name  ... Days_Until_Expiry    Expiry_Status
-3       P004  Ciprofloxacin(Anibiotic)  ...                 5  Critical Expiry
+3       P004  Ciprofloxacin(Antibiotic)  ...                 5  Critical Expiry
 
 [1 rows x 7 columns]
 Traceback (most recent call last):
@@ -53,7 +53,7 @@ TypeError: string indices must be integers, not 'list'
 ---Critical Expiry Alert---
                Product_Name Expiry_Date  Days_Until_Expiry  Stock_Quantity
 2               Paracetamol  2026-08-30                  2             200
-3  Ciprofloxacin(Anibiotic)  2026-09-02                  5              35
+3  Ciprofloxacin(Antibiotic)  2026-09-02                  5              35
 ----Near Expiry Alert----
               Product_Name Expiry_Date  Days_Until_Expiry  Stock_Quantity
 0  Amoxicillin(Antibiotic)  2026-09-15                 18              50
@@ -61,7 +61,7 @@ TypeError: string indices must be integers, not 'list'
 ---Low Stock Alert---
 ['Product_ID', 'Product_Name', 'Batch_Number', 'Expiry_Date', 'Stock_Quantity', 'Days_Until_Expiry', 'Expiry_Status']
   Product_ID              Product_Name  ... Days_Until_Expiry    Expiry_Status
-3       P004  Ciprofloxacin(Anibiotic)  ...                 5  Critical Expiry
+3       P004  Ciprofloxacin(Antibiotic)  ...                 5  Critical Expiry
 
 [1 rows x 7 columns]
                Product_Name Expiry_Date  Days_Until_Expiry  Stock_Quantity
@@ -72,5 +72,5 @@ TypeError: string indices must be integers, not 'list'
  Amoxicillin(Antibiotic)  2026-09-15                 18              50     Near Expiry
 Azithromycin(Antibiotic)  2026-11-20                 84             120      Safe Stock
              Paracetamol  2026-08-30                  2             200 Critical Expiry
-Ciprofloxacin(Anibiotic)  2026-09-02                  5              35 Critical Expiry
+Ciprofloxacin(Antibiotic)  2026-09-02                  5              35 Critical Expiry
                Vitamin C  2027-05-10                255              90      Safe Stock
