@@ -2,7 +2,7 @@
 ---Critical Expiry Alert---
                Product_Name Expiry_Date  Days_Until_Expiry  Stock_Quantity
 2               Paracetamol  2026-08-30                  2             200
-3  Ciprofloxacin(Anibiotic)  2026-09-02                  5              35
+3  Ciprofloxacin(Antibiotic)  2026-09-02                  5              35
 ----Near Expiry Alert----
               Product_Name Expiry_Date  Days_Until_Expiry  Stock_Quantity
 0  Amoxicillin(Antibiotic)  2026-09-15                 18              50
